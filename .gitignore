@@ -1,0 +1,20 @@
+.vscode/
+.idea
+bin/
+vendor/
+**/vendor/
+.history
+
+# exlude binaries: 
+**/cmd/goose/goose
+**/cmd/server/server
+
+*key.json
+*key.txt
+my.setenv.sh
+env/my.app.env
+
+# pkg for golang mod-cache:  
+/pkg/
+**/creds.json
+int.env
